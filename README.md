@@ -1,12 +1,2 @@
-# RSMOD
-适用于滚动的天空(TapTap版)的破解模块
-> 本仓库仅发布模块，源码更新请至https://github.com/C0WN0W/RsMod
-
-### 功能列表
-- 去除完整性校验
-- 去除实名认证/防沉迷
-- 去除TapTap登录
-- 去除防沉迷支付限额
-- 内购破解
-- 去广告
-- 角色无敌
+<img width="1080" height="708" alt="0326dc54c30f3115241eedfaceb87a1d" src="https://github.com/user-attachments/assets/4ee2ef31-81eb-444a-b84b-77766e713987" />
+# 跑路了
